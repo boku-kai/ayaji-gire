@@ -1,0 +1,98 @@
+{
+ "id": "w130",
+ "repo": "ayaji-gire",
+ "repository": "https://github.com/boku-kai/ayaji-gire",
+ "title": "綾地切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/036.jpg",
+     "thumb": "ndl/1017892/thumbs/036.jpg",
+     "frame": 36,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000036",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      664,
+      416,
+      1176,
+      1608
+     ],
+     "rotate": -90
+    },
+    {
+     "file": "ndl/1017892/images/037.jpg",
+     "thumb": "ndl/1017892/thumbs/037.jpg",
+     "frame": 37,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000037",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      656,
+      488,
+      1192,
+      1432
+     ],
+     "rotate": -90
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/035.jpg",
+     "thumb": "ndl/1907743/thumbs/035.jpg",
+     "frame": 35,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000035",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      622,
+      572,
+      2404,
+      1668
+     ]
+    },
+    {
+     "file": "ndl/1907743/images/036.jpg",
+     "thumb": "ndl/1907743/thumbs/036.jpg",
+     "frame": 36,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000036",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      862,
+      452,
+      2140,
+      1708
+     ]
+    }
+   ]
+  }
+ ]
+}
